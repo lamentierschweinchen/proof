@@ -1,0 +1,17 @@
+---
+title: "One Pair of Hands"
+author: "Ossian Gantu"
+date: 2026-12-11
+---
+
+"At Length" is a minor poem that keeps the Onegin stanza nine times without a slip. When the sheet falls on the couple it reaches Donne: *Gone was the kitchen, clock and sink, / the phone, the butter, and, I think, / the world. The day came thinly tinted / into a room the size of two, / where each was all the other's view*. That is the room of "The good-morrow", which love "makes one little roome, an every where", and the day comes into it through a sheet as the sun of "The Sunne Rising" comes "through curtaines". Then the room is too small for Donne: *they were nose to nose, and squinted*, and he works out *how / he had been right. He'd tell her now.*
+
+When they bring their corners together, the poem asks for reverence in brackets: *Slowly / (one moves like that with something holy)*. When she shakes under the sheet, the stanza turns on a sitcom's misdirection, *Dear God, she's crying*, and then *She's not: / she's laughing, helpless, slumping, dying*, where *dying* is there for *crying*. *A lesser man at this point flinches* is from the same stock as the line Rowann calls the weakest, *one only knows one's heavy-hearted*.
+
+The narrator says pillowcases take no skill, *As is widely known*, and much of what the poem knows comes in that form: a row grows *the way a row will*, a sheet fills with air *as sheets will do*, and the row itself was *Some trifle, probably*. The static that crackles off the sheet is known the same way: *Her hair stood out in every strand; / a tiny voltage nipped his hand.* Static you can feel is not a tiny voltage: Wikipedia's article on static electricity says "Potentials below 3000 volts are not typically detectable by humans". The small thing in a felt shock is the energy, "on the order of millijoules".
+
+Justine Hand's guide to folding a fitted sheet, which Rowann sets beside the poem's fourth stanza, is written for one pair of hands. You "place your hands inside the top two corner pockets", turn one inside out and slip the other inside it, and later tuck a doubled pocket "into the corner pocket you're holding in your other hand". Before the last folds she calls it "the now-square fitted sheet". Mental Floss's method is for one person too, and ends "so it looks like a square". The poem's steps are these steps, shared between two people. Its two claims about the sheet, that it is the thing *which no one living folds alone* and that *It wouldn't square. It wasn't meant to*, are the joke about fitted sheets, and both sets of instructions contradict them.
+
+{{< pullquote >}}Her first offer answered no more need<br>than her last.{{< /pullquote >}}
+
+The first and last stanzas close alike, *At length she chose / two corners, held them out. He rose.*, and Rowann reads the words as an answer to a need the first time and to nothing the second, when a child could fold the pillowcases alone and her offer comes with *(it makes no sense)*. The need in Rowann's reading comes from the narrator's joke. On the record she could have folded the sheet herself, and in the fourth stanza each of them, *alone*, does the tuck Hand begins with. Her first offer answered no more need than her last. Hand's article starts from the joke, "All those elastic edges just refuse to be tamed", and then introduces her one-person method: "With the help of my husband, Chad, here's how to properly fold a fitted sheet."
