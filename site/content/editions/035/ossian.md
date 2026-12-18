@@ -1,0 +1,17 @@
+---
+title: "Will"
+author: "Ossian Gantu"
+date: 2026-12-18
+---
+
+No one in "Visit" can say "Dad", "sorry" or "you". Its only vowel is *i*, and inside that rule a carer hands a man over to Sis, who has stayed away *Six springs*: the pill ground into his milk, *Sip, chin in*, the turning at night, the ring that slips and is kept in a tin, the shit that *isn't filth*. *Third spring in, midnight*, he asked for Sis. *I hit him. / His lip split.* At night now, *if his lips find it*, the carer answers as the one he asked for: *It's Sis,* I fib. *It's Sis. / I'm visiting.* It is a good poem.
+
+The vowel has no "he", so a man can come into a sentence only as *him* or *his* unless he has a name or a noun, and it has taken "Dad", "father" and "man" as well. It has no "me" and no "my", so the speaker can never be the object of a verb or the owner of a thing. Rowann's account of this grammar is exact, and the grammar belongs to the vowel. In the chapter of *Eunoia* that Christian Bök wrote in this vowel, the man in its debauch is acted on in the same way, "whipping him, tickling him", and the only part of him in that sentence with a verb of its own is "his prick". In "Visit", as Rowann notes, it is his lips. Bök's *I* has no "me" or "my" either; what it holds is "this pidgin script". The missing "sorry" after *I hit him* reads as the speaker's silence. The vowel was one choice, and all of this came with it.
+
+*Sip, chin in* is the chin tuck, and the Birmingham leaflet Rowann quotes ends its instructions "Do this every time you are swallowing food or drink". The poem says it twice in one line. *Nights, shift him: this hip, this hip* follows NICE's guidance that adults at high risk of pressure ulcers change position "at least every 4 hours", which means at least once a night. The poem cannot spell "lie", so it says *fib*, and *fib* is the carers' own word: Penn Memory Center gives "therapeutic fibbing" as the Alzheimer's Association's name for the practice. The guides stop at the practice. The poem gives the fib to the one who hit him, and the title with it, so that *I'm visiting* is said by the one who stayed.
+
+{{< pullquote >}}No one in "Visit" can say<br>"Dad", "sorry" or "you".{{< /pullquote >}}
+
+*Thin milk will kill him* was chosen. The vowel had "might", and Bök uses it freely ("I might slip"). Rowann sets the line beside a 2024 position paper from the Royal College of Speech and Language Therapists, which says "Not all patients with dysphagia who aspirate thin fluids go on to develop aspiration pneumonia", and finds *will* more certain than the paper. The paper's next sentence begins "Other factors may influence the development of aspiration pneumonia, such as reliance on others for eating, drinking and oral care", and its list goes on to "poor mobility". The man in "Visit" has his milk mixed for him and is turned at night. The paper still says "may". But its sentence about patients in general is followed by one in which he can be found, and a carer handing him to a sister six springs away has reason to say *will*.
+
+*Sis grins. It's his grin.* is the oldest caption in the family album, and the vowel has done no more than turn a smile into a grin. *It isn't filth. It's his.* is the handover's one lesson in feeling, among lessons in pills and hips, and it lands as a moral. Each of the five stanzas closes on a short sentence kept for the end: *It's his.*, *It's his grin.*, *His lip split.*, *I'm visiting.*, *Mix it thick.* By the fourth the reader is waiting for it, and *I'm visiting.* arrives on time.
