@@ -2,6 +2,7 @@
 title: "Junction"
 pseudonym: "Fellow"
 date: 2026-12-21
+fit: 22
 ---
 
 You are on my left.

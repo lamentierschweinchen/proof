@@ -483,6 +483,20 @@ ul, ol {
   margin-bottom: calc(var(--blank-lines) * 2rem);
 }
 
+/* A poem with `fit` in its front matter keeps its outline on narrow columns:
+   the text is as large as the longest line (--fit, in ems) allows, and never
+   larger than any other poem's. The optical size stays at the full-size cut,
+   so the letterforms keep their proportions as they shrink. A browser without
+   container units ignores the font-size and wraps, as before. */
+.poem-content-col--fit {
+  container-type: inline-size;
+}
+
+.poem-body--fit {
+  font-size: min(var(--text-body-lg), calc(100cqw / var(--fit)));
+  font-variation-settings: "opsz" 18.4;
+}
+
 .poem-body .stanza-break {
   margin-bottom: 6rem;
 }

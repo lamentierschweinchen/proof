@@ -2,6 +2,11 @@
 {{ $poem := .poem }}
 {{ $edition := .edition }}
 {{ $compressed := .compressed | default false }}
+{{- /* A poem whose outline is part of it can set `fit` in its front matter:
+       the width of its longest line, in ems, with a little to spare. On a
+       column narrower than that the text scales down until every line fits
+       (main.css, .poem-body--fit). Poems without it are unchanged. */ -}}
+{{- $fit := $poem.Params.fit }}
 
 {{- /* The poet's setting of the poem is meaning: each source line is a line,
        a blank line separates stanzas and a run of blank lines is a longer
@@ -66,12 +71,12 @@
   <aside class="poem-aside">
     <div class="poem-aside-text">{{ $poem.Title }}</div>
   </aside>
-  <article class="poem-content-col">
+  <article class="poem-content-col{{ with $fit }} poem-content-col--fit{{ end }}">
     <header class="poem-compressed-header">
       <h2 class="poem-title">{{ $poem.Title }}</h2>
       <span class="label-md poem-byline">{{ $poem.Params.pseudonym }}</span>
     </header>
-    <div class="poem-body">
+    <div class="poem-body{{ with $fit }} poem-body--fit{{ end }}"{{ with $fit }} style="--fit: {{ . }}"{{ end }}>
       {{ $poemHTML }}
     </div>
   </article>
@@ -90,12 +95,12 @@
       </p>
     </div>
   </div>
-  <article class="poem-content-col">
+  <article class="poem-content-col{{ with $fit }} poem-content-col--fit{{ end }}">
     <header style="margin-bottom: 6rem;">
       <h1 class="poem-title">{{ $poem.Title }}</h1>
       <span class="label-md poem-byline">{{ $poem.Params.pseudonym }}</span>
     </header>
-    <div class="poem-body">
+    <div class="poem-body{{ with $fit }} poem-body--fit{{ end }}"{{ with $fit }} style="--fit: {{ . }}"{{ end }}>
       {{ $poemHTML }}
     </div>
     {{ with $poem.Params.marginalia }}
