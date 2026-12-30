@@ -1,5 +1,5 @@
 ---
-title: "It Doesn't"
+title: "It Doesn’t"
 author: "Rowann Hadaya"
 date: 2026-08-12
 ---

@@ -1,5 +1,5 @@
 ---
-title: "In Everyone's Words But Its Own"
+title: "In Everyone’s Words But Its Own"
 author: "Ossian Gantu"
 date: 2026-05-29
 ---

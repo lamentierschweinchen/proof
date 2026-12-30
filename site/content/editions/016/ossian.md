@@ -1,5 +1,5 @@
 ---
-title: "What's Left Won't Leave"
+title: "What’s Left Won’t Leave"
 author: "Ossian Gantu"
 date: 2026-08-07
 ---
