@@ -421,6 +421,15 @@ ul, ol {
   }
 }
 
+/* On tablets six columns are too narrow for a poem's long lines, and the
+   columns to the right are empty: let the poem use them. From 1200px the
+   six columns hold nearly every line, and the layout above stands. */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .poem-section--compressed .poem-content-col {
+    grid-column: 4 / 13;
+  }
+}
+
 .poem-metadata-sticky {
   position: sticky;
   top: 10rem;
